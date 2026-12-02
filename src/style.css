@@ -58,7 +58,12 @@ header {
 .logo {
   font-size: 4em;
   margin: 0;
-  color: #e5dbff;
+  color: #f1e5ff;
+}
+
+.logo img {
+  padding-left: 1rem;
+  max-height: 70%;
 }
 
 header h3 {
@@ -67,7 +72,6 @@ header h3 {
 
 header a {
   color: inherit;
-  padding: 1rem;
 }
 
 header button {
@@ -75,6 +79,7 @@ header button {
 }
 
 #menu a {
+  padding: 1rem;
   flex-grow: 1;
   flex-basis: 0;
   color: white;
