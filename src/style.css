@@ -47,7 +47,7 @@ header {
   width: 100%;
   position: fixed;
   top: 0;
-  height: 6rem;
+  height: 5rem;
   color: #ddd;
   display: flex;
   flex-direction: row;
@@ -56,13 +56,12 @@ header {
 }
 
 .logo {
-  font-size: 4em;
-  margin: 0;
+  font-size: 3em;
+  margin: 0.5rem 0 0 1rem;
   color: #f1e5ff;
 }
 
 .logo img {
-  padding-left: 1rem;
   max-height: 70%;
 }
 
@@ -90,7 +89,7 @@ header button {
 #menu {
   border: none;
   margin: 0;
-  padding-top: 2rem;
+  padding-top: 1em;
   padding-right: 2rem;
   inset: 0 0 0 auto;
   float: right;
@@ -103,7 +102,7 @@ header button {
   header button {
     display: block;
     color: #fff;
-    font-size: 3rem;
+    font-size: 2rem;
     background-color: transparent;
     padding: 0;
     margin: 0;
